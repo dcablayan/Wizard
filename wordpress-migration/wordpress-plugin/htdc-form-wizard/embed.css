@@ -1,0 +1,14 @@
+.htdc-form-wizard-embed {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+.htdc-form-wizard-embed iframe {
+  display: block;
+  width: 100%;
+  min-height: 650px;
+  border: 0;
+  background: #f7f8f7;
+}
+

@@ -1,0 +1,42 @@
+{
+  "_pdf-fit-DQkF-ArX.js": {
+    "file": "assets/pdf-fit-DQkF-ArX.js",
+    "name": "pdf-fit",
+    "imports": [
+      "index.html"
+    ]
+  },
+  "index.html": {
+    "file": "assets/index-DjVQJ4kE.js",
+    "name": "index",
+    "src": "index.html",
+    "isEntry": true,
+    "dynamicImports": [
+      "src/spo10a-pdf.ts",
+      "src/spo010-pdf.ts"
+    ],
+    "css": [
+      "assets/index-ChSswv7k.css"
+    ]
+  },
+  "src/spo010-pdf.ts": {
+    "file": "assets/spo010-pdf-B5rYNpNC.js",
+    "name": "spo010-pdf",
+    "src": "src/spo010-pdf.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html",
+      "_pdf-fit-DQkF-ArX.js"
+    ]
+  },
+  "src/spo10a-pdf.ts": {
+    "file": "assets/spo10a-pdf-C9GLQU73.js",
+    "name": "spo10a-pdf",
+    "src": "src/spo10a-pdf.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html",
+      "_pdf-fit-DQkF-ArX.js"
+    ]
+  }
+}
